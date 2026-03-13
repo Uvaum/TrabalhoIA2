@@ -1,0 +1,44 @@
+[
+  {
+    "id": "rule_1",
+    "name": "Rule 1",
+    "condition": "has_feathers",
+    "conclusion": "is_bird",
+    "description": "If has_feathers then is_bird"
+  },
+  {
+    "id": "rule_2",
+    "name": "Rule 2",
+    "condition": "lays_eggs",
+    "conclusion": "is_oviparous",
+    "description": "If lays_eggs then is_oviparous"
+  },
+  {
+    "id": "rule_3",
+    "name": "Rule 3",
+    "condition": "has_feathers AND lays_eggs",
+    "conclusion": "is_bird",
+    "description": "If has_feathers and lays_eggs then is_bird"
+  },
+  {
+    "id": "rule_4",
+    "name": "Rule 4",
+    "condition": "has_fur",
+    "conclusion": "is_mammal",
+    "description": "If has_fur then is_mammal"
+  },
+  {
+    "id": "rule_5",
+    "name": "Rule 5",
+    "condition": "has_scales",
+    "conclusion": "is_reptile_or_fish",
+    "description": "If has_scales then is_reptile_or_fish"
+  },
+  {
+    "id": "rule_6",
+    "name": "Rule 6",
+    "condition": "lives_in_water",
+    "conclusion": "is_aquatic",
+    "description": "If lives_in_water then is_aquatic"
+  }
+]
